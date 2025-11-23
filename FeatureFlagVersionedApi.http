@@ -1,0 +1,15 @@
+@FeatureFlagVersionedApi_HostAddress = http://localhost:5110
+
+###
+
+# Products API - v1 (uses FeatureGate: UseV1ProductApi)
+GET {{FeatureFlagVersionedApi_HostAddress}}/api/v1/products
+Accept: application/json
+
+###
+
+# Products API - v2 (uses FeatureGate: UseV2ProductApi)
+GET {{FeatureFlagVersionedApi_HostAddress}}/api/v2/products
+Accept: application/json
+
+###
